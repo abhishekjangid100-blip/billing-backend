@@ -1,0 +1,5 @@
+Flask
+flask-cors
+reportlab
+num2words
+gunicorn

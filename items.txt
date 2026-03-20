@@ -1,0 +1,19 @@
+Monthly Service Charges|40.0|carton
+Fomfeeder Ir Adv 6075|450.0|pcs
+Pressure Roller 8105|4500.0|pcs
+Pressure Roller 6075|1380.0|pcs
+Heat Roller 8105|7200.0|pcs
+Heat Roller 6075|1600.0|pcs
+Transfer Belt|3300.0|pcs
+Transfer Roller|750.0|pcs
+Pickup Feeder|250.0|set
+L.R bearing|350.0|pcs
+H.R bearing|450.0|pcs
+H.R Bush|180.0|set
+Monthly Service Charges|40.0|carton
+Fomfeeder Ir Adv 6075|350.0|pcs
+Pressure Roller 8105|4500.0|pcs
+Pressure Roller 6075|1380.0|pcs
+Heat Roller 8105|7200.0|pcs
+Toner|610.0|Kg
+Fom feeder|350|Pcs
