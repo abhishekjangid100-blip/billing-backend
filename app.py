@@ -9,12 +9,15 @@ from num2words import num2words
 from datetime import datetime
 import os
 
-app = Flask(__name__)
-CORS(app)
+from flask import jsonify
 
-@app.route("/")
-def home():
-    return "Billing Backend Running ✅"
+@app.route("/customers")
+def get_customers():
+    return jsonify(load_customers())
+
+@app.route("/items")
+def get_items():
+    return jsonify(load_items())
 
 # -----------------------
 # FILES
